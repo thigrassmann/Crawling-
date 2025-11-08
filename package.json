@@ -1,0 +1,22 @@
+{
+  "name": "crawling",
+  "version": "1.0.0",
+  "description": "A web crawler project",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "jest"
+  },
+  "keywords": [
+    "web-crawler",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "jsdom": "^22.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
